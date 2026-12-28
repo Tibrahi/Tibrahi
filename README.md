@@ -10,7 +10,7 @@
 
 ## About
 
-I am a Software Engineer passionate about technology, problem-solving, and building meaningful digital experiences. I value simplicity, quality, thoughtful engineering, and continuous learning, turning ideas into practical software solutions.
+I am a Software Engineer working on software applications, system development, and customization. I work with different technologies to develop practical solutions and improve existing systems.
 
 ## Connect With Me
 
