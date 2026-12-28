@@ -149,3 +149,5 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=007ACC&height=80&section=footer" width="100%"/>
 </div>
+
+[![Tibrahi's GitHub stats](https://gitshine.com/card/Tibrahi)](https://gitshine.com/stats/Tibrahi)
