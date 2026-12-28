@@ -151,3 +151,5 @@
 </div>
 
 [![Tibrahi's GitHub stats](https://gitshine.com/card/Tibrahi)](https://gitshine.com/stats/Tibrahi)
+
+[![Tibrahi's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=Tibrahi&year=2026)](https://gitshine.com/wrapped/Tibrahi)
