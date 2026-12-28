@@ -13,53 +13,39 @@ I build reliable, scalable, and maintainable software applications.
 </div>
 
 ---
+ <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007ACC,100:001F3F&height=180&section=header&text=Tuyizere%20Ibrahim&fontSize=42&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" />
+
+<br/>
+
+<a href="https://github.com/Tibrahi">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=007ACC&center=true&vCenter=true&width=600&height=50&lines=Software+Engineer;Building+with+Purpose;Creating+Meaningful+Digital+Experiences;Always+Learning%2C+Always+Improving" alt="Animated introduction" />
+</a>
+
+<br/><br/>
+
+</div>
 
 ## About
 
-I am a Software Engineer focused on designing, developing, and maintaining software applications. My interests include application architecture, backend development, frontend engineering, database design, and software performance.
+I am a Software Engineer passionate about technology, problem-solving, and building meaningful digital experiences.
 
-I enjoy solving technical problems, learning new technologies, and building practical solutions that address real-world needs.
+I believe in writing thoughtful code, approaching challenges with curiosity, and continuously improving the way software is designed and built. I value simplicity, quality, and continuous learning.
 
-## Technical Skills
+I am driven by the opportunity to turn ideas into practical solutions and create technology that makes a difference.
 
-**Programming Languages**
+<br/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,python,php,java,rust" />
-</p>
+<div align="center">
 
-**Frontend Development**
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=400&size=16&duration=4000&pause=1500&color=007ACC&center=true&vCenter=true&width=550&height=35&lines=Think+clearly.;Build+meaningfully.;Keep+evolving." alt="Personal philosophy" />
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,angular,vue,tailwind" />
-</p>
+<br/><br/>
 
-**Backend Development**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,100:007ACC&height=110&section=footer" width="100%" />
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,django,fastapi" />
-</p>
-
-**Databases**
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase" />
-</p>
-
-**Tools & Infrastructure**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,postman,vscode" />
-</p>
-
-## Areas of Focus
-
-- Software architecture and application design
-- Frontend development and user interface engineering
-- Backend development and API design
-- Database modeling and management
-- Application security and performance
-- Version control, testing, and deployment
+</div>
 
 ## Connect With Me
 
