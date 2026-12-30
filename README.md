@@ -25,7 +25,7 @@ I am a Software Engineer working on software applications, system development, a
 <a href="https://t.me/BlackDealer2">
 <img src="https://img.shields.io/badge/Telegram-Connect-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
-<a href="https://wa.me/250725931245">
+<a href="https://wa.me/250798893468">
 <img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
 
